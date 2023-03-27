@@ -21,7 +21,10 @@ Munar | Brahian | b.munar@uniandes.edu.co | b-munar
 <h2>Inception</h2>
 
 * [Acuerdos/Contrato]()
-* [Backlog]()
+* [Backlog](Backlog)
+* [Listado de tareas]()
+* [Diseño UI]()
+* [Reunion del Equipo 1]()
 
 <h2>Sprint 1</h2>
 <h2>Sprint 2</h2>
