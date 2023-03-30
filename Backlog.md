@@ -1,4 +1,4 @@
-# Backlog
+## En la siguente tabla se encuentra la descripcion de las historias de usuario
 
 HU | Nombre | Resumen| Puntos de Historia 
 -- | -- | -- | --
