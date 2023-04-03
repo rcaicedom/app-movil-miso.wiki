@@ -2,11 +2,11 @@
 
 HU | Nombre | Resumen| Puntos de Historia | Link a listado de tareas| Diseño UI | Sprint |
 -- | -- | -- | -- | -- | -- | -- 
-HU01 | Consultar catálogo de álbumes | Como usuario visitante quiero navegar el catálogo de los para escoger los que más me interesan| 3 |[Issue1](https://github.com/rcaicedom/app-movil-miso/issues/1) | |1
+HU01 | Consultar catálogo de álbumes | Como usuario visitante quiero navegar el catálogo de los para escoger los que más me interesan| 3 |[Issue 1](https://github.com/rcaicedom/app-movil-miso/issues/1) | |1
 HU02 | Consultar la información detallada de un álbum | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él | 3 | [Issue 2](https://github.com/rcaicedom/app-movil-miso/issues/2)| |1
-HU03 | Consultar el listado de artistas | Como usuario visitante quiero ver el listado de artistas para escoger lo que más me interesan | 3 || |1
-HU04 | Consultar la información detallada de un artista| Como usuario visitante quiero ver el detalle de un artista pa ampliar la información sobre él |3 | | |2
-HU05 | Consultar listado de coleccionistas| Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese|3| | |2
-HU06 | Consultar la información detallada de coleccionista| Como usuario visitante quiero ver el detalle de un coleccioni para conocer sus gustos musicalesme interese |3| | |2
+HU03 | Consultar el listado de artistas | Como usuario visitante quiero ver el listado de artistas para escoger lo que más me interesan | 3 |[Issue 3](https://github.com/rcaicedom/app-movil-miso/issues/6)| |1
+HU04 | Consultar la información detallada de un artista| Como usuario visitante quiero ver el detalle de un artista pa ampliar la información sobre él |3 | [Issue 4]()| |2
+HU05 | Consultar listado de coleccionistas| Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese|3| [Issue 5](https://github.com/rcaicedom/app-movil-miso/issues/7) | |2
+HU06 | Consultar la información detallada de coleccionista| Como usuario visitante quiero ver el detalle de un coleccioni para conocer sus gustos musicales me interese |3| [Issue 6](https://github.com/rcaicedom/app-movil-miso/issues/5) | |2
 HU07 | Crear un álbum| Como coleccionista quiero agregar un álbum al listado|5 | [Issue 7](https://github.com/rcaicedom/app-movil-miso/issues/3)| |3
 HU08 | Asociar tracks con un álbum| Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo|5 |[Issue 8](https://github.com/rcaicedom/app-movil-miso/issues/4) | |3
