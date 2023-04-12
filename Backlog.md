@@ -2,7 +2,7 @@
 
 HU | Nombre | Resumen| Puntos de Historia | Link a listado de tareas| Diseño UI | Sprint |
 -- | -- | -- | -- | -- | -- | -- 
-HU01 | Consultar catálogo de álbumes | Como usuario visitante quiero navegar el catálogo de los para escoger los que más me interesan| 3 |[Issue 1](https://github.com/rcaicedom/app-movil-miso/issues/1) | |1
+HU01 | Consultar catálogo de álbumes | Como usuario visitante quiero navegar el catálogo de los para escoger los que más me interesan| 3 |[Issue 1](https://github.com/rcaicedom/app-movil-miso/issues/1) | [Diseño](https://www.figma.com/file/3GLznKJ0iE7VxenYZ6eTEx/Vinilos?node-id=17-2&t=5VTnHmIE1FiZqJSM-4) |1
 HU02 | Consultar la información detallada de un álbum | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él | 3 | [Issue 2](https://github.com/rcaicedom/app-movil-miso/issues/2)| |1
 HU03 | Consultar el listado de artistas | Como usuario visitante quiero ver el listado de artistas para escoger lo que más me interesan | 3 |[Issue 3](https://github.com/rcaicedom/app-movil-miso/issues/6)| |1
 HU04 | Consultar la información detallada de un artista| Como usuario visitante quiero ver el detalle de un artista pa ampliar la información sobre él |3 | [Issue 4]()| |2
