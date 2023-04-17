@@ -23,7 +23,7 @@ Munar | Brahian | b.munar@uniandes.edu.co | b-munar
 * [Acuerdos/Contrato](Documento-Acuerdo-de-trabajo)
 * [Backlog](Backlog)
 * [Listado de tareas](https://github.com/rcaicedom/app-movil-miso/issues)
-* [Diseño UI](https://www.figma.com/proto/3GLznKJ0iE7VxenYZ6eTEx/Vinilos?node-id=17-2&scaling=scale-down&page-id=0%3A1&starting-point-node-id=1%3A2&show-proto-sidebar=1)
+* [Diseño UI](https://www.figma.com/proto/3GLznKJ0iE7VxenYZ6eTEx/Vinilos?node-id=1-2&scaling=scale-down&page-id=0%3A1&starting-point-node-id=1%3A2&show-proto-sidebar=1)
 * [Reunion del Equipo 1](https://uniandes-my.sharepoint.com/personal/a_sanchez2001_uniandes_edu_co/_layouts/15/stream.aspx?id=%2Fpersonal%2Fa%5Fsanchez2001%5Funiandes%5Fedu%5Fco%2FDocuments%2FGrabaciones%2FMeeting%20with%20Andres%20Sanchez%20Sierra%2D20230330%5F195600%2DMeeting%20Recording%2Emp4&ga=1)
 * [Reunion del Equipo 2](https://uniandes-my.sharepoint.com/:v:/g/personal/ca_torrese_uniandes_edu_co/EZ_dg5RijaBOrlHM2L3PRrAB1DFGAbDAkXK46LBx9ph93g?e=f7xI8d)
 <h2>Sprint 1</h2>
