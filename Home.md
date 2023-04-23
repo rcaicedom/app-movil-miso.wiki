@@ -29,7 +29,7 @@ Munar | Brahian | b.munar@uniandes.edu.co | b-munar
 <h2>Sprint 1</h2>
 
 * [Reunion del Equipo 3](https://uniandes-my.sharepoint.com/:v:/g/personal/a_sanchez2001_uniandes_edu_co/ER_73T7FktlGqAD-hp9W4Z0BHW6hDNHIaZE_O_qRoyBj6A?e=hge8ws)
-* [Retrospectiva inception]()
+* [Retrospectiva inception](Restrospectiva-inception)
 * [Readme]()
 * [APK]()
 * [Diseño arquitectonico]()
