@@ -28,7 +28,7 @@ Munar | Brahian | b.munar@uniandes.edu.co | b-munar
 * [Reunion del Equipo 2](https://uniandes-my.sharepoint.com/:v:/g/personal/ca_torrese_uniandes_edu_co/EZ_dg5RijaBOrlHM2L3PRrAB1DFGAbDAkXK46LBx9ph93g?e=f7xI8d)
 <h2>Sprint 1</h2>
 
-* [Reunion del Equipo 3]()
+* [Reunion del Equipo 3](https://uniandes-my.sharepoint.com/:v:/g/personal/a_sanchez2001_uniandes_edu_co/ER_73T7FktlGqAD-hp9W4Z0BHW6hDNHIaZE_O_qRoyBj6A?e=hge8ws)
 * [Retrospectiva inception]()
 * [Readme]()
 * [APK]()
