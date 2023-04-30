@@ -34,7 +34,7 @@ Munar | Brahian | b.munar@uniandes.edu.co | b-munar
 * [Readme]()
 * [APK]()
 * [Diseño arquitectonico]()
-* [Estrategia de pruebas]()
+* [Estrategia de pruebas](Estrategia-de-pruebas-1)
 * [Artefactos de pruebas](Artefactos-de-prueba)
 <h2>Sprint 2</h2>
 <h2>Sprint 3</h2>
