@@ -33,7 +33,7 @@ Munar | Brahian | b.munar@uniandes.edu.co | b-munar
 * [Reunión del equipo 4](https://uniandes-my.sharepoint.com/:v:/g/personal/a_sanchez2001_uniandes_edu_co/EVIedXxtjeFMhSfXAb3SqPgB6VAGabgZUe-9LXio1_hOjQ?e=EcSXws)
 * [Readme]()
 * [APK]()
-* [Diseño arquitectonico]()
+* [Diseño arquitectonico](Diseño-Arquitectonico)
 * [Estrategia de pruebas](Estrategia-de-pruebas-1)
 * [Artefactos de pruebas](Artefactos-de-prueba)
 <h2>Sprint 2</h2>
