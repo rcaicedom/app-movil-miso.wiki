@@ -31,12 +31,14 @@ Munar | Brahian | b.munar@uniandes.edu.co | b-munar
 * [Reunion del Equipo 3](https://uniandes-my.sharepoint.com/:v:/g/personal/a_sanchez2001_uniandes_edu_co/ER_73T7FktlGqAD-hp9W4Z0BHW6hDNHIaZE_O_qRoyBj6A?e=hge8ws)
 * [Retrospectiva inception](Restrospectiva-inception)
 * [Reunión del equipo 4](https://uniandes-my.sharepoint.com/:v:/g/personal/a_sanchez2001_uniandes_edu_co/EVIedXxtjeFMhSfXAb3SqPgB6VAGabgZUe-9LXio1_hOjQ?e=EcSXws)
-* [Readme]()
+* [Readme](https://github.com/rcaicedom/app-movil-miso)
 * [APK](https://github.com/rcaicedom/app-movil-miso/releases)
 * [Release](https://github.com/rcaicedom/app-movil-miso/releases)
 * [Diseño arquitectonico](Diseño-Arquitectonico)
 * [Estrategia de pruebas](Estrategia-de-pruebas-1)
 * [Artefactos de pruebas](Artefactos-de-prueba)
+
+Nota: Para la historia de usuario de listar artistas solo se utilizó el endpoint /musicians, queda sumarlo al de bands en el siguiente sprint.
 <h2>Sprint 2</h2>
 <h2>Sprint 3</h2>
 
