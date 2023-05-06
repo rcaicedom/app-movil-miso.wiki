@@ -40,6 +40,15 @@ Munar | Brahian | b.munar@uniandes.edu.co | b-munar
 
 Nota: Para la historia de usuario de listar artistas solo se utilizó el endpoint /musicians, queda sumarlo al de bands en el siguiente sprint.
 <h2>Sprint 2</h2>
+
+* [APK]()
+* [Retrospectiva Sprint 1]()
+* [Diseño arquitectonico]()
+* [Estrategia de pruebas]()
+* [Release]()
+* [Artefactos de pruebas]()
+* [Reunión del equipo 4](https://uniandes-my.sharepoint.com/:v:/g/personal/ca_torrese_uniandes_edu_co/ESbvk06EkadErSJV6DnguvQBkU8cmiXRkYx2NaJ9PFAQCA?e=0nmLZZ)
+
 <h2>Sprint 3</h2>
 
 
