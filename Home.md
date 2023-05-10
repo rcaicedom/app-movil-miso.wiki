@@ -47,6 +47,11 @@ Nota: Para la historia de usuario de listar artistas solo se utilizó el endpoin
 * [Estrategia de pruebas]()
 * [Release]()
 * [Artefactos de pruebas]()
+* [Detalle de las micro-optimizaciones realizadas]()
+* [Burndown chart]()
+* [Reporte del perfilamiento de la app]()
+* [Reflexión de la estimación de la iteración 1]()
+
 * [Reunión del equipo 5](https://uniandes-my.sharepoint.com/:v:/g/personal/ca_torrese_uniandes_edu_co/ESbvk06EkadErSJV6DnguvQBkU8cmiXRkYx2NaJ9PFAQCA?e=0nmLZZ)
 * [Reunión del equipo 6](https://uniandes-my.sharepoint.com/:v:/g/personal/ca_torrese_uniandes_edu_co/EaLga9ZRVZxGlnBDqXE-jncBtE05ZByM7yqM_JxGn_O2jA?e=jSzGpD)
 
