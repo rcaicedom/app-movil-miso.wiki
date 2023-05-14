@@ -4,6 +4,8 @@ Adjuntamos el inventario de pruebas E2E realizadas.
 
 Adicional adjuntamos un corto video con los resultados de la ejecución 
 [Video Ejecución pruebas E2E](https://uniandes-my.sharepoint.com/:v:/g/personal/r_caicedom_uniandes_edu_co/EW6wideRfPZOlEIOeLOA7wAB-soci6zvdl3a_ebKrRrZSw?e=TLYAGa)
+
+Nota: Para la correcta ejecución de las prueba asegurese de que el emulador tiene conexión a internet.
 ### Scripts
 Para las pruebas E2E se definió realizar una prueba por cada HU, encontrará el código de las pruebas en el repositorio en la ruta /app-movil-miso/blob/develop/Vinilos/app/src/androidTest/java/com/example/vinilos/E2ETests.java
 ### Reporte de defectos
