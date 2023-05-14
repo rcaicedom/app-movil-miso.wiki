@@ -47,7 +47,7 @@ Nota: Para la historia de usuario de listar artistas solo se utilizó el endpoin
 * [Estrategia de pruebas]()
 * [Release]()
 * [Artefactos de pruebas]()
-* [Detalle de las micro-optimizaciones realizadas]()
+* [Detalle de las micro-optimizaciones realizadas](Detalle-Micro-Optimizaciones)
 * [Burndown chart]()
 * [Reporte del perfilamiento de la app]()
 * [Reflexión de la estimación de la iteración 1]()
