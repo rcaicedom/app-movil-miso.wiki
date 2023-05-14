@@ -46,7 +46,7 @@ Nota: Para la historia de usuario de listar artistas solo se utilizó el endpoin
 * [Diseño arquitectonico](Diseño-Arquitectonico-2)
 * [Estrategia de pruebas]()
 * [Release]()
-* [Artefactos de pruebas]()
+* [Artefactos de pruebas](Artefactos-de-prueba-2)
 * [Detalle de las micro-optimizaciones realizadas](Detalle-Micro-Optimizaciones)
 * [Burndown chart]()
 * [Reporte del perfilamiento de la app]()
