@@ -1,4 +1,6 @@
 ### Documento Diseño Arquitectónico
+[Documento de Arquitectura Moviles.pdf](https://github.com/rcaicedom/app-movil-miso/files/11472323/Documento.de.Arquitectura.Moviles.pdf)
+
 ### Modelo de datos
 ![ClasesMovil vpd](https://github.com/rcaicedom/app-movil-miso/assets/111368259/ea24c635-cd6d-4f05-bc61-f5c6fc301eb7)
 ### Modelo GUI
