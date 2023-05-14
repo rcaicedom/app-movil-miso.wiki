@@ -1,1 +1,1 @@
-Reflexion
+Respecto a los tiempos implementados en en la iteración 1 consideramos que fueron correctamente utilizados y repartidos, esto por que llegamos a tiempo a la entrega sin correr, además obtuvimos buena retroalimentación, inicialmente pesábamos que hacer 3 HU podría ser mucho para el tiempo que teniamos pero finalmente  estuvo bien y asi mismo mantuvimos el plan para el siguiente sprint. 
