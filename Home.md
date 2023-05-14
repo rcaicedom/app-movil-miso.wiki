@@ -43,7 +43,7 @@ Nota: Para la historia de usuario de listar artistas solo se utilizó el endpoin
 
 * [APK]()
 * [Retrospectiva Sprint 1](Retrospectiva-Sprint-1)
-* [Diseño arquitectonico]()
+* [Diseño arquitectonico](Diseño-Arquitectonico-2)
 * [Estrategia de pruebas]()
 * [Release]()
 * [Artefactos de pruebas]()
