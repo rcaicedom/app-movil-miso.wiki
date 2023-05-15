@@ -41,11 +41,11 @@ Munar | Brahian | b.munar@uniandes.edu.co | b-munar
 Nota: Para la historia de usuario de listar artistas solo se utilizó el endpoint /musicians, queda sumarlo al de bands en el siguiente sprint.
 <h2>Sprint 2</h2>
 
-* [APK]()
+* [APK](https://github.com/rcaicedom/app-movil-miso/releases/tag/V2)
 * [Retrospectiva Sprint 1](Retrospectiva-Sprint-1)
 * [Diseño arquitectonico](Diseño-Arquitectonico-2)
-* [Estrategia de pruebas]()
-* [Release]()
+* [Estrategia de pruebas](Estrategia-de-pruebas-2)
+* [Release](https://github.com/rcaicedom/app-movil-miso/releases/tag/V2)
 * [Artefactos de pruebas](Artefactos-de-prueba-2)
 * [Detalle de las micro-optimizaciones realizadas](Detalle-Micro-Optimizaciones)
 * [Burndown chart](Burndown-Chart)
