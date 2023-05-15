@@ -11,3 +11,4 @@ Para las pruebas E2E se definió realizar una prueba por cada HU, encontrará el
 ### Reporte de defectos
 Para esta iteración y con la estrategia de pruebas aplicadad no se encontraron defectos en la aplicación.
 ### Análisis de desempeño
+Puede encontrar el análisis de despeño en nuestra estrategia de pruebas en el siguiente link: [Estrategia de pruebas](https://github.com/rcaicedom/app-movil-miso/wiki/Estrategia-de-pruebas-2)
