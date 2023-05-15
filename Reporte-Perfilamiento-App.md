@@ -10,8 +10,24 @@ Para la ejecución de esta actividad realizamos la ejecución del perfilamiento 
 * Ejecución con versión Optimizada: 
 ![image](https://github.com/rcaicedom/app-movil-miso/assets/111368259/7ed93197-14f3-4377-bb79-f55c960a44b8)
 
-* Interpretación: 
-Al realizar el perfilamiento de la app antes y después de optimizar, analizamos los resultados arrojados y encontramos que, tanto en consumo de memoria como consumo de CPU, no hubo una gran diferencia. En cuanto a memoria, los picos de uso llegan a los mismos puntos al iniciar actividades, que es entre 170 MB y 180 MB. Al analizar el uso de CPU, encontramos que para algunas actividades el uso disminuye y para otras aumenta, de la siguiente manera:
+### Ejecución 2
+* Carácteristicas del dispositivo: 
+
+![captura_de_pantalla_2023-05-14_a_la_s__8 48 46_p m _480](https://github.com/rcaicedom/app-movil-miso/assets/53886791/747e1489-115e-4e4c-9f8e-8a07e0be2d14)
+
+
+* Ejecución con versión No Optimizada:
+
+![captura_de_pantalla_2023-05-14_a_la_s__8 43 04_p m _720](https://github.com/rcaicedom/app-movil-miso/assets/53886791/605b1456-7c37-45f2-861e-447945d95891)
+
+ 
+* Ejecución con versión Optimizada: 
+
+![captura_de_pantalla_2023-05-14_a_la_s__8 42 20_p m _720](https://github.com/rcaicedom/app-movil-miso/assets/53886791/7e99452a-8e73-4993-8cd6-479ba11c8527)
+
+
+###  Interpretación: 
+Al realizar el perfilamiento de la app antes y después de optimizar, analizamos los resultados arrojados y encontramos que, tanto en consumo de memoria como consumo de CPU, no hubo una gran diferencia. En cuanto a memoria, los picos de uso llegan a los mismos puntos al iniciar actividades, que es entre 170 MB y 180 MB, y los valles se encuentran entre 140 MB y 150MB. Al analizar el uso de CPU, encontramos que para algunas actividades el uso disminuye y para otras aumenta, de la siguiente manera:
 
 |Actividad| % CPU en App No Optimizada | % CPU en App Optimizada|
 |-----|-----|----|
@@ -22,4 +38,4 @@ Al realizar el perfilamiento de la app antes y después de optimizar, analizamos
 |ArtistasActivity| 9% | 8% |
 |ArtistasDetalleActivity| 5% | 5% |
 
-Como se puede apreciar, en promedio no hubo una diferencia apreciable en el porcentaje de consumo de CPU entre todas las actividades.
+Como se puede apreciar, en promedio no hubo una diferencia apreciable en el porcentaje de consumo de CPU entre todas las actividades. Este análisis corresponde a la ejecución numero 1. Las demás ejecuciones muestran un comportamiento muy similar, por lo que no vale la pena extraer los datos puntuales de estos, sino que los datos de la ejecución 1 bastan para tener una noción del consumo de recursos de la app. 
