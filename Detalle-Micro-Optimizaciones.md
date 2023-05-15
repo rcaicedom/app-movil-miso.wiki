@@ -16,3 +16,5 @@ Pasamos de 5 Warnings a 7, la razón de no completar todas es que al retirar la 
 
 Realizamos tambien un optimize imports al proyecto para eliminar los import no utilizados, podria ver la evidencia en el PR cerrado donde se incorporadon los cambios. 
 
+PR con Microoptimizaciones:[Link PR](https://github.com/rcaicedom/app-movil-miso/pull/24)
+
