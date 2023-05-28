@@ -8,3 +8,6 @@
 
 ### Diagrama de componentes
 ![diagram de componentes](https://github.com/rcaicedom/app-movil-miso/assets/111368259/7b2e22e9-e555-4e7e-97e0-8a31faf9b74a)
+
+### Modelo GUI
+![Modelo GUI](https://github.com/rcaicedom/app-movil-miso/assets/111368259/028589ab-2d57-4225-b46d-15fc95069eac)
