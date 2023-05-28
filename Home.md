@@ -63,7 +63,7 @@ Nota: Para la historia de usuario de listar artistas solo se utilizó el endpoin
 * [Diseño arquitectonico](Diseño-Arquitectonico-3)
 * [Estrategia de pruebas]()
 * [Reflexión de la estimación iteración 2](Reflexión-estimación-2)
-* [Burndown chart 2]()
+* [Burndown chart 2](Burndown-Chart-2)
 * [Detalle de las micro-optimizaciones realizadas]()
 * [Buenas prácticas usadas para mejorar consumo de memoria, evitar ANRs y mejorar accesibilidad](Buenas-prácticas-usadas-para-mejorar-consumo-de-memoria,-evitar-ANRs-y-mejorar-accesibilidad)
 * [Reporte del perfilamiento de la app]()
