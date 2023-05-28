@@ -7,5 +7,6 @@ Sin warnings de Accesibilidad
 <img width="715" alt="Captura de pantalla 2023-05-27 a la(s) 12 48 45 p m" src="https://github.com/rcaicedom/app-movil-miso/assets/111368259/15371d98-7d42-4e2d-aa3f-d2f8d19e32f7">
 
 ### Reporte AccesibilityScanner
+El el siguiente reporte encontrará tanto el reporte de primera vez, como el reporte por segunda vez luego de hacer correcciones dado el primer reporte:
 
-[Reporte AccesibilityScanner-2.pdf](https://github.com/rcaicedom/app-movil-miso/files/11585290/Reporte.AccesibilityScanner-2.pdf)
+[Reporte AccesibilityScanner-3.pdf](https://github.com/rcaicedom/app-movil-miso/files/11585961/Reporte.AccesibilityScanner-3.pdf)
