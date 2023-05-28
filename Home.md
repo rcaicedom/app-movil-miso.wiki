@@ -68,7 +68,7 @@ Nota: Para la historia de usuario de listar artistas solo se utilizó el endpoin
 * [Buenas prácticas usadas para mejorar consumo de memoria, evitar ANRs y mejorar accesibilidad]()
 * [Reporte del perfilamiento de la app]()
 * [Análisis de accesibilidad]()
-* [Resultados estrategia de pruebas]()
+* [Resultados estrategia de pruebas](Artefactos-de-prueba-3)
 
 
 
