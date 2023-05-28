@@ -9,4 +9,6 @@ Sin warnings de Accesibilidad
 ### Reporte AccesibilityScanner
 El el siguiente reporte encontrará tanto el reporte de primera vez, como el reporte por segunda vez luego de hacer correcciones dado el primer reporte:
 
+Encontramos que inicialmente la app en todas las pantallas tenia bastantes problemas de accesibilidad, luego al ejecutar cambios dados por el reporte encontramos que la mayoria de pantallas ya no tienen sugerencias y los problemas reportados son muchos menos.
+
 [Reporte AccesibilityScanner-3.pdf](https://github.com/rcaicedom/app-movil-miso/files/11585961/Reporte.AccesibilityScanner-3.pdf)
