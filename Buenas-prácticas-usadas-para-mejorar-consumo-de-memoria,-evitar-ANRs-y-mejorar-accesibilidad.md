@@ -3,6 +3,8 @@ Para este caso, inicialmente decidimos revisar las sugerencias del Lint de Andro
 nuestro principal warning fue Image Without content description, el cual fue correigido añadiendo las descripciones necesarias. 
 Luego ejecutamos el AccesibilityScanner sobre la app, evidenciamos que teniamos varios problemas, formato de texto, alineaciones, colores, los cuales pasamos a corregirlos y despues de esto volvimos a correr el AccesibiliyScanner donde los errores se redujeron bastante y muchas de las pantallas aparecen sin sugerencias.
 
+Para mas detalle puede dirijirse al reporte de Accesibilidad en el siguiente link [Reporte Accesibilidad](https://github.com/rcaicedom/app-movil-miso/wiki/Accesibilidad), donde podrá encontrar documetación más detalladaa al respecto.
+
 
 ### Mejoras para consumo de memoria
 Para manejar el consumo de memoria, se utilizó una estrategia de caching, en la cual se "cachean" los albumes, artistas y coleccionistas una vez se accede al detalle de estos. De esta forma, al ingresar nuevamente al detalle (en caso de que se encuentre en memoria), no se hace un nuevo llamado HTTP al back sino que la información se obtiene directamente de memoria. Para el caching utilizamos la estructura LruCache de android. 
