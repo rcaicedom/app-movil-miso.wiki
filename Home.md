@@ -61,7 +61,7 @@ Nota: Para la historia de usuario de listar artistas solo se utilizó el endpoin
 * [Reunión del equipo 7](https://uniandes-my.sharepoint.com/:v:/g/personal/ca_torrese_uniandes_edu_co/EXBbjABCfoFAncDVN_IQu-MBJwDQcMSPvxGg_gePyPINoQ?e=KQMXO8)
 * [Reunión del equipo 8](https://uniandes-my.sharepoint.com/:v:/g/personal/ca_torrese_uniandes_edu_co/EXpjO93G-rhJvYxx4uOLDsYBdmL1XS0XHG0YV77ze4rHWA?e=U6V0ue)
 * [Diseño arquitectonico](Diseño-Arquitectonico-3)
-* [Estrategia de pruebas]()
+* [Estrategia de pruebas](Estrategia-de-pruebas-3)
 * [Reflexión de la estimación iteración 2](Reflexión-estimación-2)
 * [Burndown chart 2](Burndown-Chart-2)
 * [Detalle de las micro-optimizaciones realizadas](Detalle-Micro-Optimizaciones-sprint3)
