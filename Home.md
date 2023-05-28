@@ -57,7 +57,7 @@ Nota: Para la historia de usuario de listar artistas solo se utilizó el endpoin
 <h2>Sprint 3</h2>
 
 * [APK](https://github.com/rcaicedom/app-movil-miso/releases)
-* [Release]()
+* [Release](https://github.com/rcaicedom/app-movil-miso/releases/tag/V3)
 * [Reunión del equipo 7](https://uniandes-my.sharepoint.com/:v:/g/personal/ca_torrese_uniandes_edu_co/EXBbjABCfoFAncDVN_IQu-MBJwDQcMSPvxGg_gePyPINoQ?e=KQMXO8)
 * [Reunión del equipo 8](https://uniandes-my.sharepoint.com/:v:/g/personal/ca_torrese_uniandes_edu_co/EXpjO93G-rhJvYxx4uOLDsYBdmL1XS0XHG0YV77ze4rHWA?e=U6V0ue)
 * [Diseño arquitectonico](Diseño-Arquitectonico-3)
