@@ -65,7 +65,7 @@ Nota: Para la historia de usuario de listar artistas solo se utilizó el endpoin
 * [Reflexión de la estimación iteración 2](Reflexión-estimación-2)
 * [Burndown chart 2]()
 * [Detalle de las micro-optimizaciones realizadas]()
-* [Buenas prácticas usadas para mejorar consumo de memoria, evitar ANRs y mejorar accesibilidad]()
+* [Buenas prácticas usadas para mejorar consumo de memoria, evitar ANRs y mejorar accesibilidad](Buenas-prácticas-usadas-para-mejorar-consumo-de-memoria,-evitar-ANRs-y-mejorar-accesibilidad)
 * [Reporte del perfilamiento de la app]()
 * [Análisis de accesibilidad](Accesibilidad)
 * [Resultados estrategia de pruebas](Artefactos-de-prueba-3)
