@@ -24,6 +24,19 @@ Para la ejecución de esta actividad realizamos la ejecución del perfilamiento 
 * Ejecución con versión Optimizada: 
 <img width="1241" alt="Captura de pantalla 2023-05-28 a la(s) 1 34 35 p m" src="https://github.com/rcaicedom/app-movil-miso/assets/111368259/4889aba6-2b96-4df5-a4b0-d86fb169d04c">
 
+### Ejecución 3
+* Carácteristicas del dispositivo:
+
+<img width="277" alt="Captura de pantalla 2023-05-28 a la(s) 3 45 37 p m" src="https://github.com/rcaicedom/app-movil-miso/assets/111368259/b5dc3310-b5b9-4f3e-bf7b-5aff3875cb27">
+
+* Ejecución con versión No Optimizada: 
+![image](https://github.com/rcaicedom/app-movil-miso/assets/111368259/b21329ac-7589-4690-9564-ae026f123d82)
+
+
+* Ejecución con versión Optimizada: 
+![image (1)](https://github.com/rcaicedom/app-movil-miso/assets/111368259/0834e829-df56-4407-aeb6-d2156138c355)
+
+
 <h3>Interpretación:</h3>
 Al realizar el perfilamiento de la app antes y después de optimizar, analizamos los resultados arrojados y encontramos que, tanto en consumo de memoria como consumo de CPU, no hubo una gran diferencia al igual que en los resultados del perfilamiento anterior. En cuanto a memoria, los picos de uso llegan a los mismos puntos al iniciar actividades, que es entre 168 MB y 200 MB valores muy cercanos a los mismos reportados en el ejercicio anterior, y los valles se encuentran entre 130 MB y 140MB sin embargo estos valores si son menores a los reportados en el ejercicio anterior siendo ahora nuestro máximo valle el mínimo del anterior. Al analizar el uso de CPU, encontramos que para algunas actividades el uso disminuye y para otras aumenta, de la siguiente manera:
 
