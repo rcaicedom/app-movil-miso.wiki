@@ -1,0 +1,2 @@
+
+Sobre la estimación realizada para la iteración 2 concluimos que fue correctamente ejecutada y los tiempos asignados fueron adecuadamente utilizados, tuvimos una buena calificación también , teniamos algo de duda ya que de nuevo ibamos a ejecutar 3HU pensamos que depronto sería mucho pero realmente pudimos reusar codigo y concentrarnos también en pruebas y en formas de optimizar la app sin necesidad de correr. Tampoco tuvimos carry over para el ultimo sprint, consideramos que la estimación fue correcta al igual que la ejecución.
